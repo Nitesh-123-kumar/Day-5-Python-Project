@@ -1,0 +1,45 @@
+
+{
+  "students": [
+    {
+      "id": 101,
+      "name": "Rahul Sharma",
+      "course": "Python",
+      "marks": 85,
+      "attendance": 90,
+      "status": "active"
+    },
+    {
+      "id": 102,
+      "name": "Priya Patel",
+      "course": "Java",
+      "marks": 92,
+      "attendance": 95,
+      "status": "active"
+    },
+    {
+      "id": 103,
+      "name": "Amit Verma",
+      "course": "Python",
+      "marks": 35,
+      "attendance": 55,
+      "status": "inactive"
+    },
+    {
+      "id": 104,
+      "name": "Sneha Singh",
+      "course": "JavaScript",
+      "marks": 78,
+      "attendance": 82,
+      "status": "active"
+    },
+    {
+      "id": 105,
+      "name": "Karan Mehta",
+      "course": "Python",
+      "marks": 65,
+      "attendance": 75,
+      "status": "active"
+    }
+  ]
+}

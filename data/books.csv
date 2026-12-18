@@ -1,0 +1,7 @@
+book_id,title,author,category,available_copies,price
+201,Python Basics,John Smith,Programming,5,450
+202,Java Complete Guide,James Lee,Programming,0,550
+203,HTML and CSS,David Miller,Web Development,8,350
+204,JavaScript Guide,Robert Brown,Web Development,3,400
+205,Data Structures,Mark Wilson,Computer Science,2,600
+206,Advanced Python,John Smith,Programming,0,750

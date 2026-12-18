@@ -1,0 +1,82 @@
+{
+    "generated_at": "2026-12-19T01:20:06.054408+05:30",
+    "summary": {
+        "total_students": 5,
+        "eligible_students": 4,
+        "total_books": 6,
+        "available_books": 4,
+        "unavailable_books": 2
+    },
+    "students": [
+        {
+            "id": 101,
+            "name": "Rahul Sharma",
+            "course": "Python",
+            "marks": 85.0,
+            "attendance": 90.0,
+            "status": "active",
+            "grade": "A"
+        },
+        {
+            "id": 102,
+            "name": "Priya Patel",
+            "course": "Java",
+            "marks": 92.0,
+            "attendance": 95.0,
+            "status": "active",
+            "grade": "A"
+        },
+        {
+            "id": 104,
+            "name": "Sneha Singh",
+            "course": "JavaScript",
+            "marks": 78.0,
+            "attendance": 82.0,
+            "status": "active",
+            "grade": "B"
+        },
+        {
+            "id": 105,
+            "name": "Karan Mehta",
+            "course": "Python",
+            "marks": 65.0,
+            "attendance": 75.0,
+            "status": "active",
+            "grade": "C"
+        }
+    ],
+    "books": [
+        {
+            "book_id": 201,
+            "title": "Python Basics",
+            "author": "John Smith",
+            "category": "Programming",
+            "available_copies": 5,
+            "price": 450.0
+        },
+        {
+            "book_id": 203,
+            "title": "HTML and CSS",
+            "author": "David Miller",
+            "category": "Web Development",
+            "available_copies": 8,
+            "price": 350.0
+        },
+        {
+            "book_id": 204,
+            "title": "JavaScript Guide",
+            "author": "Robert Brown",
+            "category": "Web Development",
+            "available_copies": 3,
+            "price": 400.0
+        },
+        {
+            "book_id": 205,
+            "title": "Data Structures",
+            "author": "Mark Wilson",
+            "category": "Computer Science",
+            "available_copies": 2,
+            "price": 600.0
+        }
+    ]
+}

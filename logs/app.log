@@ -1,0 +1,21 @@
+2026-12-19 01:09:01,353 - INFO - Application started successfully
+2026-12-19 01:11:35,644 - INFO - Loaded 5 valid student records
+2026-12-19 01:11:35,644 - ERROR - Could not process books CSV file
+Traceback (most recent call last):
+  File "C:\Users\Nitesh Kesharwani\OneDrive\Desktop\python-4-day-tasks\Day-5-Python-Project\data_processor.py", line 101, in load_books
+    raise ValueError("CSV file is missing required columns")
+ValueError: CSV file is missing required columns
+2026-12-19 01:11:35,648 - INFO - Audit reports generated successfully
+2026-12-19 01:11:35,649 - INFO - Data processing completed
+2026-12-19 01:18:05,791 - INFO - Loaded 5 student records
+2026-12-19 01:18:05,804 - ERROR - Unable to process book data
+Traceback (most recent call last):
+  File "C:\Users\Nitesh Kesharwani\OneDrive\Desktop\python-4-day-tasks\Day-5-Python-Project\data_processor.py", line 116, in load_books
+    raise ValueError("CSV file is missing required columns")
+ValueError: CSV file is missing required columns
+2026-12-19 01:18:05,809 - INFO - Audit reports generated successfully
+2026-12-19 01:18:05,809 - INFO - Data processing completed successfully
+2026-12-19 01:20:06,051 - INFO - Loaded 5 student records
+2026-12-19 01:20:06,054 - INFO - Loaded 6 book records
+2026-12-19 01:20:06,056 - INFO - Audit reports generated successfully
+2026-12-19 01:20:06,056 - INFO - Data processing completed successfully

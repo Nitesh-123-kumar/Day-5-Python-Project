@@ -1,0 +1,10 @@
+PYTHON DATA PROCESSING AUDIT REPORT
+========================================
+
+Generated: 2026-12-19T01:20:06.054408+05:30
+
+Total students: 5
+Eligible students: 4
+Total books: 6
+Available books: 4
+Unavailable books: 2
